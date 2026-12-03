@@ -1,0 +1,51 @@
+[project]
+site_name = "Materialized Linux Docs"
+site_url = "https://m3e-linux-docs.vercel.app/"
+site_description = "Documentation for Materialized Linux — a Material 3 desktop distribution on Debian 13."
+site_author = "Materialized Linux contributors"
+copyright = "Copyright &copy; 2026 Materialized Linux contributors (MIT)"
+docs_dir = "docs"
+site_dir = "site"
+repo_url = "https://github.com/Jihoo125/m3e-linux"
+repo_name = "Jihoo125/m3e-linux"
+edit_uri = "https://github.com/Jihoo125/m3e-linux-docs/edit/main/docs/"
+
+nav = [
+  { "Home" = "index.md" },
+  { "Running the Live ISO" = "running-the-live-iso.md" },
+  { "Building from Source" = "building-from-source.md" },
+  { "Architecture" = "architecture.md" },
+  { "Applications" = "applications.md" },
+  { "Theming and Material 3" = "theming-and-material-3.md" },
+  { "Testing" = "testing.md" },
+  { "Roadmap and Status" = "roadmap-and-status.md" },
+  { "Design Decisions" = "design-decisions.md" },
+  { "Troubleshooting" = "troubleshooting.md" },
+  { "Contributing" = "contributing.md" },
+  { "License" = "license.md" },
+  { "Security" = "security.md" },
+]
+
+[project.theme]
+name = "material"
+palette = [
+  { scheme = "default", primary = "amber", accent = "amber", toggle = { icon = "material/brightness-7", name = "Switch to dark mode" } },
+  { scheme = "slate", primary = "amber", accent = "amber", toggle = { icon = "material/brightness-4", name = "Switch to light mode" } },
+]
+features = [
+  "navigation.instant",
+  "navigation.tracking",
+  "navigation.sections",
+  "navigation.top",
+  "search.highlight",
+  "content.code.copy",
+]
+
+[project.markdown_extensions]
+admonition = {}
+pymdownx_details = {}
+pymdownx_highlight = {}
+pymdownx_superfences = {}
+pymdownx_inlinehilite = { guess_lang = false }
+toc = { permalink = true }
+tables = {}
