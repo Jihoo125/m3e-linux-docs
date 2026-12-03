@@ -43,9 +43,9 @@ features = [
 
 [project.markdown_extensions]
 admonition = {}
-pymdownx_details = {}
-pymdownx_highlight = {}
-pymdownx_superfences = {}
-pymdownx_inlinehilite = { guess_lang = false }
 toc = { permalink = true }
 tables = {}
+"pymdownx.details" = {}
+"pymdownx.highlight" = {}
+"pymdownx.superfences" = {}
+"pymdownx.inlinehilite" = {}
