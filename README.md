@@ -37,7 +37,7 @@ This repo is configured for **Vercel** (not GitHub Pages):
   and `outputDirectory: site`.
 - Import the repo in Vercel (Framework Preset: **Other**) and deploy; every push to
   `main` redeploys. Or via CLI: `vercel --prod`.
-- Published URL: `https://m3e-linux-docs.vercel.app/`.
+- Published URL: `https://docs.m3e.jihoo125.it.kr/` (custom domain on Vercel).
 
 `zensical build --strict` fails on broken internal links, so CI catches link rot.
 

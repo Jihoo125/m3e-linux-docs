@@ -1,6 +1,6 @@
 [project]
 site_name = "Materialized Linux Docs"
-site_url = "https://m3e-linux-docs.vercel.app/"
+site_url = "https://docs.m3e.jihoo125.it.kr/"
 site_description = "Documentation for Materialized Linux — a Material 3 desktop distribution on Debian 13."
 site_author = "Materialized Linux contributors"
 copyright = "Copyright &copy; 2026 Materialized Linux contributors (MIT)"
